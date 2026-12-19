@@ -6,7 +6,7 @@
   const cacheKey = 'wordarrival.com.learn-korean.dmg-downloads.v4';
   const maxAge = 15 * 60 * 1000;
   const installer = /^WordArrival-Learn-Korean-\d+\.\d+\.\d+-arm64(?:-Notarized)?\.dmg$/;
-  const endpoint = 'https://api.github.com/repos/WordArrival/wordarrival.com/releases';
+  const endpoint = 'https://api.github.com/repos/PlayfulElephant/wordarrival.com/releases';
 
   function render(total, checkedAt) {
     const number = total.toLocaleString('en-US');
