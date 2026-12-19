@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>Support the developer · WordArrival</title>
+  <style>
+    body { margin: 0; color: #182f45; background: #fcf8ee; font: 1rem/1.6 system-ui, sans-serif; }
+    main { width: min(36rem, 88%); margin: 16vh auto 2rem; overflow-wrap: anywhere; }
+    h1 { font-size: clamp(1.5rem, 6vw, 2.25rem); line-height: 1.24; }
+    a { color: #182f45; text-underline-offset: .24em; }
+    #support { display: inline-block; background: #a33525; color: white; padding: .8rem 1.1rem; border-radius: .55rem; font-weight: 650; }
+    a:focus-visible { outline: 3px solid #185873; outline-offset: 4px; }
+  </style>
+  <noscript><meta http-equiv="refresh" content="0;url=https://buymeacoffee.com/playfulelephant"></noscript>
+</head>
+<body>
+  <main>
+    <a href="/">WordArrival</a>
+    <h1>Opening Buy Me a Coffee…</h1>
+    <a id="support" rel="noreferrer" href="https://buymeacoffee.com/playfulelephant">Continue to Buy Me a Coffee</a>
+  </main>
+  <script>
+    const link = document.getElementById('support');
+    const messages = [
+      [
+        "en",
+        "Support the developer",
+        "Opening Buy Me a Coffee…",
+        "Continue to Buy Me a Coffee"
+      ],
+      [
+        "es",
+        "Apoya al desarrollador",
+        "Abriendo Buy Me a Coffee…",
+        "Ir a Buy Me a Coffee"
+      ],
+      [
+        "zh-Hans",
+        "支持开发者",
+        "正在打开 Buy Me a Coffee…",
+        "前往 Buy Me a Coffee"
+      ],
+      [
+        "de",
+        "Entwickler unterstützen",
+        "Buy Me a Coffee wird geöffnet…",
+        "Weiter zu Buy Me a Coffee"
+      ],
+      [
+        "fr",
+        "Soutenir le développeur",
+        "Ouverture de Buy Me a Coffee…",
+        "Continuer vers Buy Me a Coffee"
+      ],
+      [
+        "ja",
+        "開発者を応援する",
+        "Buy Me a Coffee を開いています…",
+        "Buy Me a Coffee に進む"
+      ],
+      [
+        "ko",
+        "개발자 후원하기",
+        "Buy Me a Coffee로 이동하고 있어요…",
+        "Buy Me a Coffee에서 후원하기"
+      ]
+    ];
+    const language = navigator.language.split('-')[0];
+    const translation = messages.find(([locale]) => locale.split('-')[0] === language);
+    if (translation) {
+      document.documentElement.lang = translation[0];
+      document.title = translation[1] + ' · WordArrival';
+      document.querySelector('h1').textContent = translation[2];
+      link.textContent = translation[3];
+    }
+    window.location.replace(link.href);
+  </script>
+</body>
+</html>
